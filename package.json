@@ -1,0 +1,11 @@
+{
+  "name": "daemon-test-project",
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "node index.js",
+    "build": "echo build"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
